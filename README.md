@@ -4,6 +4,7 @@ Public policy pages for the BakiHub app (সব দোকানের বাক�
 
 - Privacy Policy: `index.html`
 - Terms of Use: `terms.html`
+- Delete Account: `delete-account.html`
 
 Effective date: 14 December 2026
 Developer: Obaydul Haque Akash, Founder & CEO, OHAXY
